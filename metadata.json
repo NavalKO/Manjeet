@@ -1,0 +1,5 @@
+{
+  "name": "Shipsy Reconciliation Portal",
+  "description": "Automated invoice and consignment reconciliation tool for Shipsy. Upload PDF invoices and Excel order sheets to identify discrepancies.",
+  "requestFramePermissions": []
+}

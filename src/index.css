@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-shipsy-blue: #002B49;
+  --color-shipsy-orange: #FF6B00;
+  --color-shipsy-light: #F4F7F9;
+  --color-shipsy-purple: #5D5FEF;
+  --color-shipsy-green: #10B981;
+}
